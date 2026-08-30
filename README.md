@@ -15,7 +15,7 @@ Software Engineer passionate about quality, simplicity, and continuous improveme
 - Implementing monitoring with Grafana
 - Building **Kaizen** - A minimalist productivity app
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ```text
 Backend:     Golang • Node.js • TypeScript • Python
@@ -54,13 +54,13 @@ Minimalist productivity app embodying the philosophy of continuous improvement. 
 
 ## Connect
 
-- 🌐 **Portfolio:** [dfagundez.github.io](https://dfagundez.github.io)
-- 💼 **LinkedIn:** [linkedin.com/in/dfagundez](https://linkedin.com/in/dfagundez)
-- 🐦 **X:** [@dfagundez_](https://twitter.com/dfagundez_)
-- 📷 **Instagram:** [@dfagundezz](https://instagram.com/dfagundezz)
-- 🦊 **GitLab:** [gitlab.com/dfagundezz](https://gitlab.com/dfagundezz)
+- **Portfolio:** [dfagundez.github.io](https://dfagundez.github.io)
+- **LinkedIn:** [linkedin.com/in/dfagundez](https://linkedin.com/in/dfagundez)
+- **X:** [@dfagundez_](https://twitter.com/dfagundez_)
+- **Instagram:** [@dfagundezz](https://instagram.com/dfagundezz)
+- **GitLab:** [gitlab.com/dfagundezz](https://gitlab.com/dfagundezz)
 
-## 🌍 Languages
+## Languages
 
 🇬🇧 English (pre-intermediate) • 🇪🇸 Español • 🇧🇷 Português (basic)
 
