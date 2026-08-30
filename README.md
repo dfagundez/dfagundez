@@ -1,48 +1,45 @@
-# 👋 Hi, I'm Diego Fagundez
+# Hi, I'm Diego Fagundez
 
 Software Engineer passionate about quality, simplicity, and continuous improvement.
 
-## 🌱 Philosophy
+## Philosophy
 
 **改善 Kaizen** - Continuous improvement, one commit at a time  
 **侘寂 Wabi-Sabi** - Beauty in simplicity and imperfection
 
-## 💻 Current Focus
+## Current Focus
 
-- 🔭 Working @ **Kavak** as Software Engineer
-- 🌱 Building with **Golang**, **Node.js/TypeScript**, and **Python**
-- 🚀 Managing ~10 microservices projects
-- 📊 Implementing monitoring with DataDog & Grafana
-- 🎋 Building **Kaizen** - A minimalist productivity app
-- ☁️ Founding **KumoStudio** - Software studio for custom development & SaaS products
+- Working @ **IOL Privé** as Software Engineer
+- Building with **Golang**, **Node.js/TypeScript**, and **Python**
+- Managing ~30 projects
+- Implementing monitoring with Grafana
+- Building **Kaizen** - A minimalist productivity app
 
 ## 🛠️ Tech Stack
 
 ```text
 Backend:     Golang • Node.js • TypeScript • Python
 Frontend:    Next.js • Angular • React
-Database:    PostgreSQL • Supabase
+Database:    PostgreSQL • Supabase • MongoDB • SQLServer
 DevOps:      Docker • DataDog • Grafana
-Testing:     Selenium • Cypress • Postman
+Could:       AWS
+Testing:     Selenium • Cypress • Postman • Playwright
 ```
 
-## 🚀 Projects
+## Projects
 
 ### [改善 Kaizen](https://kaizen-bice.vercel.app)
 Minimalist productivity app embodying the philosophy of continuous improvement. Capture ideas, execute tasks incrementally, and track daily improvements.
 
 **Stack:** Next.js • TypeScript • Supabase • Tailwind CSS
 
-### 雲 KumoStudio *(In Foundation)*
-Software studio focused on custom application development and building SaaS products for specific industry challenges.
-
-## 📈 GitHub Stats
+## GitHub Stats
 
 ![Diego's GitHub stats](https://github-readme-stats.vercel.app/api?username=dfagundez&show_icons=true&theme=calm&hide_border=true&bg_color=fafaf8&title_color=4a5f4f&icon_color=d4a574&text_color=2c3333)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dfagundez&layout=compact&theme=calm&hide_border=true&bg_color=fafaf8&title_color=4a5f4f&text_color=2c3333)
 
-## 💼 Experience
+## Experience
 
 **Software Engineer @ Kavak** *(2021 - Present)*
 - Backend development with Golang, Node.js/TypeScript, and Python
@@ -55,7 +52,7 @@ Software studio focused on custom application development and building SaaS prod
 - Development of automation frameworks from scratch
 - API testing and quality assurance across multiple e-commerce projects
 
-## 📫 Connect
+## Connect
 
 - 🌐 **Portfolio:** [dfagundez.github.io](https://dfagundez.github.io)
 - 💼 **LinkedIn:** [linkedin.com/in/dfagundez](https://linkedin.com/in/dfagundez)
@@ -65,7 +62,7 @@ Software studio focused on custom application development and building SaaS prod
 
 ## 🌍 Languages
 
-🇬🇧 English • 🇪🇸 Español • 🇧🇷 Português
+🇬🇧 English (pre-intermediate) • 🇪🇸 Español • 🇧🇷 Português (basic)
 
 ---
 
